@@ -1,0 +1,27 @@
+{
+  "name": "cse341",
+  "version": "1.0.0",
+  "description": "My First Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikecarter216/cse-341-project.git"
+  },
+  "author": "Michael Akpan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mikecarter216/cse-341-project/issues"
+  },
+  "homepage": "https://github.com/mikecarter216/cse-341-project#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.0.1",
+    "express": "^5.1.0",
+    "mongodb": "^6.17.0",
+    "swagger-autogen": "^2.23.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
